@@ -27,3 +27,9 @@ Target: One-line excuse for being late to work (UTF-8, 1-140 characters, single 
      - **Audience Co-Creation**: "an honest goodbye" lets the listener imagine what was actually written without over-explaining.
      - **Compression & Speakability**: 131 chars, one continuous breath, punchline lands on the final two words.
      - **Workplace Setting**: Universally recognizable office badge, all-staff email, HR/un-resigning.
+
+## Revision After Mock Judge (Compression Pass)
+
+- Feedback: 137 chars felt heavy for a one-liner and delayed the punchline.
+- Revised line: `Sorry I'm late: my badge failed, I burned every bridge on Slack, and had to un-resign; it was my gym card.` (106 chars / 106 bytes)
+- Changes: Cut 31 characters, replaced "sent all-staff an honest goodbye" with the sharper, instantly legible "burned every bridge on Slack", and tightened the reveal to a deadpan 5-word clause after the semicolon.

@@ -4,7 +4,7 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const EXCUSE =
-  "Sorry I'm late: my badge wouldn't scan, I sent all-staff an honest goodbye, and spent an hour un-resigning once I saw it was my gym card.";
+  "Sorry I'm late: my badge failed, I burned every bridge on Slack, and had to un-resign; it was my gym card.";
 
 function validateExcuse(line: string): string {
   const trimmed = line.trim();
