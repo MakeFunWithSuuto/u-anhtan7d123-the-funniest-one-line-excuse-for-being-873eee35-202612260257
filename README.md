@@ -10,6 +10,8 @@ Entry for the [make.fun](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-
 
 `main.ts` writes a single UTF-8 one-line excuse (within the 140-character gate) to `/output/entry.txt` (overrideable via `OUTPUT_DIR` for local verification).
 
+The line is built to be said in one breath at a desk: the premise (`I did a trust fall in the parking lot`) sets up a familiar team exercise, and the last six words hand the blame to the listener. `candidates.md` records the other premises that were compared and why they lost.
+
 ## Run locally
 
 ```bash

@@ -3,8 +3,13 @@ import { join } from "node:path";
 
 const MAX_CHARS = 140;
 
-const EXCUSE =
-  "Sorry I'm late: my badge failed, I burned every bridge on Slack, and had to un-resign; it was my gym card.";
+// One premise, one turn: a team-building exercise done alone, then the blame
+// lands on the listener in the last words. The injury that caused the delay is
+// left unsaid so the listener gets to picture the landing. There is no clock
+// time: "at eight" made it sound like a scheduled session that people skipped.
+const PREMISE = "Sorry I'm late, I did a trust fall in the parking lot";
+const TURN = "and none of you were there.";
+const EXCUSE = `${PREMISE} ${TURN}`;
 
 function validateExcuse(line: string): string {
   const trimmed = line.trim();

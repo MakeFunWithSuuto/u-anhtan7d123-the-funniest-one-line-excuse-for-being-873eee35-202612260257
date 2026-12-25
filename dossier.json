@@ -1,10 +1,10 @@
 {
   "competition": "u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35",
-  "title": "Un-Resigning Over a Gym Card",
-  "entry_txt": "Sorry I'm late: my badge failed, I burned every bridge on Slack, and had to un-resign; it was my gym card.",
-  "char_count": 106,
-  "byte_count": 106,
+  "title": "Trust Fall, Parking Lot",
+  "entry_txt": "Sorry I'm late, I did a trust fall in the parking lot and none of you were there.",
+  "char_count": 81,
+  "byte_count": 81,
   "files": {
-    "main.ts": "Writes a single UTF-8 one-line excuse (106 chars, 106 bytes) to /output/entry.txt with gate validation (1..140 chars, single line, non-blank)."
+    "main.ts": "Joins a premise (a trust fall done alone in the parking lot) and a turn (none of you were there) into one line, checks the 1..140 single-line gate, and writes it to /output/entry.txt."
   }
 }

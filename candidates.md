@@ -33,3 +33,37 @@ Target: One-line excuse for being late to work (UTF-8, 1-140 characters, single 
 - Feedback: 137 chars felt heavy for a one-liner and delayed the punchline.
 - Revised line: `Sorry I'm late: my badge failed, I burned every bridge on Slack, and had to un-resign; it was my gym card.` (106 chars / 106 bytes)
 - Changes: Cut 31 characters, replaced "sent all-staff an honest goodbye" with the sharper, instantly legible "burned every bridge on Slack", and tightened the reveal to a deadpan 5-word clause after the semicolon.
+
+## Round 2: New Premises (badge line dropped)
+
+Public entry titles show that badge, alarm, elevator, snooze and "got a minute?" lines are crowded, so this round leaves them.
+
+A. `Sorry I'm late, you texted "quick chat tomorrow?" so I sold my car to get ahead of the layoff.`
+   - H4 (over-explained): "to get ahead of the layoff" states what the listener should infer.
+
+B. `Running late: we started clapping for the new CEO in the lobby and nobody will be the first to stop.`
+   - Strong picture, but one connection only (H3): social fear of stopping.
+
+C. `Sorry I'm late, my GPS said "You have arrived," I looked up at this place, and I needed a minute.`
+   - H1/H5: a wry smile rather than a laugh.
+
+D. `I'm late because you told me to act like an owner, so I rolled in at eleven. Anyway, we're letting you go.`
+   - Two twists from one premise (owners keep their own hours, owners fire people), and the second lands on the listener.
+   - H6 risk: "so I rolled in at eleven" repeats what "act like an owner" already implies.
+
+E. `Sorry I'm late, I did a trust fall in the parking lot and none of you were there.`
+   - Physical and short; the listener supplies the injury. Trust falls appear in a few other titles.
+
+F. `Sorry I'm late, my daughter asked what I actually do here and neither of us has recovered.`
+   - Relatable, but the "what do you even do" premise is familiar (H1).
+
+G. `Sorry I'm late, I just got out of Friday's team-building escape room. Thanks for waiting.`
+   - Good accusation at the end; the logic "a whole weekend locked in" takes a moment (H2).
+
+## Round 2 Result: line E
+
+Two independent blind judges (Claude Sonnet and Claude Haiku) compared every pair against the published criteria, with the line order reversed between them.
+
+- E (trust fall) took 6 and 8 wins of 8, and B (CEO clapping) took 7 and 7. E was kept: it is 20 bytes shorter, and B leans on a known applause anecdote.
+- D2 (act like an owner) won all 8 with one judge and 1 with the other, who read its last sentence as not part of the excuse. Dropped as too risky.
+- The weak point both named for E is that the delay is inferred. A draft with "at eight" read as a scheduled session people skipped, so the time was cut and the fall is left to the listener.
